@@ -92,8 +92,6 @@ python main.py --profile aggressive_speed
 python main.py --profile cautious_safety
 python main.py --profile smooth
 python main.py --profile too_smooth         # intentional failure demo
-python main.py --profile base_brief         # exact brief score weights
-python main.py --save run.gif               # render GIF (no window)
 ```
 
 ---
