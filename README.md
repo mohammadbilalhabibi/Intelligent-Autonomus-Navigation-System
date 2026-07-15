@@ -1,6 +1,6 @@
 # Intelligent Autonomous Navigation System
 
-**AI Programming: University Course Project**
+**AI Programming Project**
 
 A modular Python system that navigates a robot from a start position to a goal
 on a 2D occupancy grid. It combines a **global planner (A\*)**, a **local planner
